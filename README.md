@@ -55,7 +55,7 @@ This dashboard helps answer the following business questions:
 - Data Modeling
 
 ---
-
+.
 ## 🧹 Data Preparation
 
 The dataset was prepared using Power Query by:
